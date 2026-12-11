@@ -1,4 +1,4 @@
-# zero-waste-ai-workflows
+# Zero Waste AI Workflows
 Run AI like a lean workshop: a free local model for routine work, capped cloud help for hard problems, and a human in charge.
 
 Zero-Waste AI Workflows shows non-technical leaders how to build a hybrid local-cloud setup from lean manufacturing ideas. Route routine tasks to a free local model. Keep a hard daily cap on paid cloud use. Add a "second brain" of four separate note vaults. Manage everything through a simple task desk with clear roles and human sign-off.
@@ -15,4 +15,5 @@ A weekend starter kit, plus guidance for scaling to a company team
 
 Every chapter has copy-and-paste setup steps and a clear diagram. No coding background needed.
 
-[![Watch the video](https://img.youtube.com/vi/R2sB31pIQ40/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+
+[![Watch the video](https://img.youtube.com/vi/R2sB31pIQ40/maxresdefault.jpg)](https://www.youtube.com/watch?v=R2sB31pIQ40)
