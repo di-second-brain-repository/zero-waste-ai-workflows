@@ -14,3 +14,5 @@ Click tracking that measures results instead of likes
 A weekend starter kit, plus guidance for scaling to a company team
 
 Every chapter has copy-and-paste setup steps and a clear diagram. No coding background needed.
+
+https://youtu.be/R2sB31pIQ40
