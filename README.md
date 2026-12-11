@@ -15,4 +15,4 @@ A weekend starter kit, plus guidance for scaling to a company team
 
 Every chapter has copy-and-paste setup steps and a clear diagram. No coding background needed.
 
-https://youtu.be/R2sB31pIQ40
+[![Watch the video](https://img.youtube.com/vi/R2sB31pIQ40/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
